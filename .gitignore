@@ -7,3 +7,6 @@ uploads/
 *.log
 server-out.log
 server-err.log
+
+.vercel
+.env*
