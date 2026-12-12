@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+uploads/
+.env
+.vercel/
+*.log
+server-out.log
+server-err.log
